@@ -65,6 +65,7 @@ Add-ins and extensions that bring SQL Server features into SQL Server Management
 
 - [dbachecks](https://github.com/dataplat/dbachecks) - PowerShell module that validates SQL Server environments against configurable best-practice checks.
 - [dbatools](https://github.com/dataplat/dbatools) - PowerShell module with hundreds of commands for automating SQL Server administration, migrations, and best practices.
+- [sql-healthcheck-kit](https://github.com/SmokinTokens/sql-healthcheck-kit) - Open source command-line tool for Linux, macOS, and WSL that runs 84 read-only checks and writes an HTML and Markdown report with a fix for each finding.
 - [SQL Server Maintenance Solution](https://ola.hallengren.com/) - Ola Hallengren's free scripts for backups, integrity checks, and index and statistics maintenance.
 - [SQL Server Migration Assistant (SSMA)](https://learn.microsoft.com/sql/ssma/sql-server-migration-assistant) - Microsoft's free tool for migrating Oracle, MySQL, DB2, SAP ASE, and Access databases to SQL Server.
 
